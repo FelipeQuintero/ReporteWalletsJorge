@@ -3,35 +3,5 @@ Dash is running on http://0.0.0.0:8055/
 [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
  * Running on all addresses (0.0.0.0)
  * Running on http://127.0.0.1:8055
- * Running on http://192.168.0.182:8055
+ * Running on http://192.168.0.140:8055
 [33mPress CTRL+C to quit[0m
-127.0.0.1 - - [19/Dec/2025 07:29:03] "GET / HTTP/1.1" 200 -
-127.0.0.1 - - [19/Dec/2025 07:29:03] "GET /_dash-layout HTTP/1.1" 200 -
-127.0.0.1 - - [19/Dec/2025 07:29:03] "GET /_dash-dependencies HTTP/1.1" 200 -
-127.0.0.1 - - [19/Dec/2025 07:29:04] "POST /_dash-update-component HTTP/1.1" 200 -
-127.0.0.1 - - [19/Dec/2025 07:29:04] "POST /_dash-update-component HTTP/1.1" 200 -
-127.0.0.1 - - [19/Dec/2025 07:29:04] "POST /_dash-update-component HTTP/1.1" 200 -
-127.0.0.1 - - [19/Dec/2025 07:29:04] "POST /_dash-update-component HTTP/1.1" 200 -
-127.0.0.1 - - [19/Dec/2025 07:29:04] "POST /_dash-update-component HTTP/1.1" 200 -
-127.0.0.1 - - [19/Dec/2025 07:29:04] "POST /_dash-update-component HTTP/1.1" 200 -
-127.0.0.1 - - [19/Dec/2025 07:29:05] "POST /_dash-update-component HTTP/1.1" 200 -
-127.0.0.1 - - [19/Dec/2025 07:29:05] "POST /_dash-update-component HTTP/1.1" 200 -
-127.0.0.1 - - [19/Dec/2025 07:29:05] "GET /_favicon.ico?v=3.2.0 HTTP/1.1" 200 -
-📥 Cargando archivo: Wallets Monitoring Global Ledger.xlsx
-📊 Leyendo archivo Excel con múltiples hojas...
-✅ Hoja 'Wallets Monitoring Clients': 299 filas, 30 columnas
-✅ Hoja 'Companies Information': 34 filas, 21 columnas
-✅ Merge realizado: 542 filas, 50 columnas
-✅ Hoja 'Resumen_Clientes': 22 filas
-✅ Merge con Resumen_Clientes: 542 filas
-✅ 34 Risk Indicators cargados (diccionario hardcoded)
-✅ Archivo cargado: 542 registros
-127.0.0.1 - - [19/Dec/2025 07:29:08] "POST /_dash-update-component HTTP/1.1" 200 -
-127.0.0.1 - - [19/Dec/2025 07:29:08] "POST /_dash-update-component HTTP/1.1" 200 -
-127.0.0.1 - - [19/Dec/2025 07:29:09] "POST /_dash-update-component HTTP/1.1" 200 -
-127.0.0.1 - - [19/Dec/2025 07:29:09] "POST /_dash-update-component HTTP/1.1" 200 -
-127.0.0.1 - - [19/Dec/2025 07:29:09] "POST /_dash-update-component HTTP/1.1" 200 -
-127.0.0.1 - - [19/Dec/2025 07:29:09] "POST /_dash-update-component HTTP/1.1" 200 -
-127.0.0.1 - - [19/Dec/2025 07:29:09] "POST /_dash-update-component HTTP/1.1" 200 -
-127.0.0.1 - - [19/Dec/2025 07:29:12] "POST /_dash-update-component HTTP/1.1" 200 -
-127.0.0.1 - - [19/Dec/2025 07:29:12] "POST /_dash-update-component HTTP/1.1" 200 -
