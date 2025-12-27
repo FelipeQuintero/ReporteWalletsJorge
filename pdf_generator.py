@@ -1077,16 +1077,16 @@ class PDFReportGenerator:
         
         cont_promedio = (cont_fuente_avg + cont_uso_avg) / 2
         
-        # Convertir contaminación promedio a categoría con rango
-        if cont_promedio <= 35:
+        # Rango de contaminación basado en el Nivel de Riesgo Global (cat)
+        if cat == "BAJO":
             cont_categoria = "BAJO"
             cont_rango = "0% - 35%"
             interp_contaminacion = "Baja exposición histórica"
-        elif cont_promedio <= 70:
+        elif cat == "MEDIO":
             cont_categoria = "MEDIO"
             cont_rango = "36% - 70%"
             interp_contaminacion = "Exposición moderada"
-        else:
+        else:  # ALTO o SIN DATOS
             cont_categoria = "ALTO"
             cont_rango = "71% - 100%"
             interp_contaminacion = "Alta exposición histórica"
@@ -1397,8 +1397,7 @@ class PDFReportGenerator:
             "",
             ""
         ])
-        
-        
+
         # Crear tabla
         sig_table = Table(signature_data, colWidths=[3.0*inch, 1.5*inch, 2.0*inch])
         sig_table.setStyle(TableStyle([
@@ -1470,7 +1469,7 @@ class PDFReportGenerator:
         if signature_elements is not None:
             story.extend(signature_elements)
 
-        story.append(Spacer(1, 0.3 * inch))
+        story.append(Spacer(1, 2 * inch))
         story.append(Paragraph(
             "<b>NOTA:</b> Este reporte ha sido generado automáticamente con fines informativos y de compliance."
             "Los scores y niveles de riesgo presentados se calculan mediante algoritmos de análisis automatizado, conforme a una metodología interna de evaluación y monitoreo, y no constituyen por sí mismos una determinación definitiva de riesgo.",
